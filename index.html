@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protección Animal - Página Educativa</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#ffffff;
+  color:#111;
+  scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+  height:80vh;
+  background:linear-gradient(120deg,#ff7a00,#ffffff);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+header h1{
+  font-size:2.8em;
+}
+
+header p{
+  font-size:1.2em;
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  background:#ff7a00;
+  text-align:center;
+  padding:12px;
+  z-index:999;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:10px;
+  font-weight:bold;
+}
+
+/* SECCIONES */
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+.card{
+  background:#fff3e6;
+  border-left:6px solid #ff7a00;
+  padding:20px;
+  border-radius:12px;
+  margin:20px 0;
+  box-shadow:0 6px 18px rgba(0,0,0,0.1);
+}
+
+h2{
+  color:#ff7a00;
+}
+
+/* GALERÍA */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:15px;
+}
+
+.gallery img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* BOTÓN */
+.btn{
+  display:inline-block;
+  padding:12px 18px;
+  background:#ff7a00;
+  color:white;
+  border-radius:8px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+/* ESTADÍSTICAS */
+.stats{
+  display:flex;
+  justify-content:space-around;
+  flex-wrap:wrap;
+}
+
+.stat{
+  text-align:center;
+  margin:10px;
+}
+
+.stat h3{
+  color:#ff7a00;
+  font-size:2em;
+}
+
+/* QUIZ */
+button{
+  background:#ff7a00;
+  border:none;
+  color:white;
+  padding:10px;
+  margin:5px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  background:#111;
+  color:white;
+  padding:30px;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🐾 Protección Animal</h1>
+  <p>Conciencia, respeto y educación para un mundo mejor</p>
+</header>
+
+<nav>
+  <a href="#teoria">Marco Teórico</a>
+  <a href="#galeria">Galería</a>
+  <a href="#impacto">Impacto</a>
+  <a href="#stats">Estadísticas</a>
+  <a href="#quiz">Quiz</a>
+  <a href="#conclusion">Conclusión</a>
+</nav>
+
+<section id="teoria">
+<div class="card">
+<h2>📘 Marco Teórico</h2>
+<p>
+El maltrato animal es cualquier acción u omisión que cause sufrimiento a un animal.
+Está relacionado con la falta de educación y empatía social.
+</p>
+</div>
+</section>
+
+<section id="galeria">
+<div class="card">
+<h2>📸 Galería</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1517849845537-4d257902454a">
+<img src="https://images.unsplash.com/photo-1558944351-3fe7b4f5c3c2">
+<img src="https://images.unsplash.com/photo-1453365607868-7deed8cc7d26">
+<img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8">
+</div>
+</div>
+</section>
+
+<section id="impacto">
+<div class="card">
+<h2>⚠️ Impacto</h2>
+<ul>
+<li>Estrés y sufrimiento animal</li>
+<li>Pérdida de biodiversidad</li>
+<li>Violencia social</li>
+<li>Falta de empatía</li>
+</ul>
+</div>
+</section>
+
+<section id="stats">
+<div class="card">
+<h2>📊 Datos Importantes</h2>
+
+<div class="stats">
+<div class="stat">
+<h3>1200+</h3>
+<p>Casos reportados</p>
+</div>
+
+<div class="stat">
+<h3>800+</h3>
+<p>Rescates</p>
+</div>
+
+<div class="stat">
+<h3>500+</h3>
+<p>Adopciones</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="quiz">
+<div class="card">
+<h2>🧠 Quiz educativo</h2>
+<p>¿Qué es lo mejor para los animales?</p>
+
+<button onclick="res('Correcto: Adoptar')">Adoptar</button>
+<button onclick="res('Incorrecto: Comprar')">Comprar</button>
+<button onclick="res('Incorrecto: Ignorar')">Ignorar</button>
+
+<p id="r"></p>
+</div>
+</section>
+
+<section id="conclusion">
+<div class="card">
+<h2>🧠 Conclusión</h2>
+<p>
+Proteger a los animales es un acto de humanidad.
+La educación y la empatía son la clave para reducir el maltrato.
+</p>
+</div>
+</section>
+
+<footer>
+<p>Creado por hania Solíz bendimez</p>
+</footer>
+
+<script>
+function res(text){
+  document.getElementById("r").innerText = text;
+}
+</script>
+
+</body>
+</html>
